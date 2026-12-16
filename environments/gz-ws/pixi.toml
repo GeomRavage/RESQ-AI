@@ -1,0 +1,15 @@
+[workspace]
+channels = ['conda-forge']
+name = "gz-ws"
+platforms = ['win-64']
+version = "0.1.0"
+
+[tasks]
+
+[dependencies]
+gz-sim = "8.*"
+
+[activation.env]
+QT_PLUGIN_PATH = '%CONDA_PREFIX%\Library\plugins'
+QT_QPA_PLATFORM_PLUGIN_PATH = '%CONDA_PREFIX%\Library\plugins\platforms'
+GZ_SIM_RESOURCE_PATH = '%CONDA_PREFIX%\Library\share\gz'
