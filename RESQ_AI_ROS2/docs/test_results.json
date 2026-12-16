@@ -1,0 +1,31 @@
+{
+  "integration_passed": 19,
+  "checks": [
+    "Collision P2, medical + traffic",
+    "No delivery before human approval",
+    "Direct tool bypass rejected",
+    "Edit creates new revision; stale approval rejected",
+    "Approved requests persisted",
+    "Duplicate dispatch prevented",
+    "Acknowledgement persisted",
+    "P1 escalation with same incident and fresh approval",
+    "Escalation sends four linked requests",
+    "Unavailable unit triggers replacement and approval",
+    "Reject prevents sending",
+    "Human closure releases assigned units",
+    "normal is review only",
+    "steam is review only",
+    "Review goal changes action plan",
+    "Invalid zone rejected",
+    "Invalid goal rejected",
+    "Novel fire input yields computed routes",
+    "Tool outage fails closed"
+  ],
+  "synthetic_priority_correct": 30,
+  "emergencies_detected": 20,
+  "emergency_cases": 20,
+  "false_emergency_flags": 0,
+  "nonemergency_cases": 10,
+  "service_agreement": 20,
+  "median_detection_seconds": 0.04
+}
